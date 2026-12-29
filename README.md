@@ -1,5 +1,7 @@
 # Scribble
 
+**English** · [Українська](README.uk.md)
+
 A small language whose programs are ten pen strokes. [`programs/digits15.scr`](programs/digits15.scr)
 reads MNIST digits in **15 bytes** (hex `0105103fcaa453f93ac8f51cea8956`).
 
