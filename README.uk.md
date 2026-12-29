@@ -6,6 +6,8 @@
 [`programs/digits15.scr`](programs/digits15.scr) читає цифри MNIST за **15 байтів**
 (hex `0105103fcaa453f93ac8f51cea8956`).
 
+**[Намалюйте цифру й спробуйте у браузері](https://scribble-mnist.vercel.app)**
+
 ![Десять розчерків 15-байтової програми для класів від 0 до 9](strokes.png)
 
 ```sh

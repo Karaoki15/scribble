@@ -5,6 +5,8 @@
 A small language whose programs are ten pen strokes. [`programs/digits15.scr`](programs/digits15.scr)
 reads MNIST digits in **15 bytes** (hex `0105103fcaa453f93ac8f51cea8956`).
 
+**[Draw a digit and try it in your browser](https://scribble-mnist.vercel.app)** (the page is in Ukrainian).
+
 ![The ten strokes in the 15-byte program, for classes 0 to 9](strokes.png)
 
 ```sh
